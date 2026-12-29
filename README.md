@@ -1,54 +1,42 @@
-# 工业控制台 · 等距机械图标系统 / Industrial Console · Isometric Mechanical Icon System
+# 工业控制台 · 等距机械图标系统
 
-中文 | English below
+给工业设备监控控制台做的 24 枚等距（30°）机械图标：24×24 网格、1.5 px 描边、圆头圆角，按「动力 / 流体 / 控制 / 结构」四组各 6 枚。每个体块用顶面、左面、右面三层明度区分，状态灯和操作焦点统一用橙色。
 
-## 交付内容
-本仓库是 Visual Coding「参考设计复刻 · 图标系统复刻 · 专家」的一道完整题包，含四部分：
+## 怎么跑
 
-1. **原始需求**：`task/brief.md`（R1–R11 多轮演进与验收标准映射）
-2. **输入素材**：`inputs/data/icons.json`（24 枚图标几何定义）、`inputs/design/spec.md`（量化设计规范）、`inputs/design/reference.png`（1440×900 参考图）
-3. **参考成品**：`solution/`（零依赖原生 HTML/CSS/JS，直接打开 `index.html` 即可运行），`solution/README.md` 为需求→实现对照表
-4. **验收 rubric**：`rubric.md`（视觉 V1–V5 / 功能 F1–F6 / 定量 Q1–Q6 + 反向检查）
+双击 `solution/index.html`，或者 `cd solution && python -m http.server 8000`。
 
-## 关键指标
-- 24×24 网格，默认 1.5 px 描边，round cap/join，安全区 `1.5`；30° 等距投影 · 三面明度分层
-- 24 枚原创图标，动力 / 流体 / 控制 / 结构 四组各 6 枚
-- 支持检索、分组、尺寸、描边、双主题、构造线、详情/复制 SVG、导出 Sprite 与 JSON
-- 一键复验：`python tools/verify.py`（末行 `ALL CHECKS PASSED (n/n)`）
-- 实测结果见 `verification-evidence.json`；三档视口截图见 `evidence/`
+## 仓库里有什么
 
-## 关键实测数字 / Key Measured Results
+- `task/brief.md` —— 需求书（R1–R11）
+- `inputs/data/icons.json` —— 24 枚图标的几何定义（等距体块与辅助原语）
+- `inputs/design/spec.md` —— 等距投影、尺寸、配色与主题规范；`reference.png` 是 1440×900 参考截图
+- `solution/` —— `index.html` / `styles.css` / `app.js` / `data.js`
+- `rubric.md` —— 评分表（V1–V5 / F1–F6 / Q1–Q6）
+- `tools/` —— `gen_icons.py`、`build_data_js.py`、`capture_reference.py`、`verify.py`
 
-| 项 / Metric | 实测 / Measured |
+## 实测
+
+| 项 | 结果 |
 |---|---|
-| 一键复验 / Verification | `ALL CHECKS PASSED (64/64)`（64 项断言全过 / 64 checks passed） |
-| 参考图相似度 / Reference similarity | `1.0000`（阈值 ≥ 0.985） |
-| 确定性截图 / Deterministic SHA-256 | `597d1755b136b5c2…`（两次独立加载完全相同 / identical across reloads） |
-| 聚合哈希 / Aggregate hash | `be473e15`（JS 与 Python 独立复算一致 / matched） |
-| 图标数量 / Icon count | 24 枚，4 组各 6 枚 / 24 icons, 4 groups of 6 |
-| 三档视口 / Viewports | 390 / 768 / 1440 px 均无横向溢出 / no horizontal overflow |
+| `python tools/verify.py` | 64/64 |
+| 参考截图相似度 | 1.0000 |
+| 确定性截图 SHA-256 | `597d1755…`（两次独立加载相同） |
+| 聚合哈希（JS vs Python） | `be473e15`，一致 |
+| 图标数量 | 24 枚，4 组 × 6 |
+| 视口 | 390 / 768 / 1440 无横向滚动 |
 
-## 复现
-```bash
-python tools/gen_icons.py          # 生成 inputs/data/icons.json
-python tools/build_data_js.py      # 生成 solution/data.js
-python tools/capture_reference.py  # 重新捕获参考图
-python tools/verify.py             # 完整验收（需 Python 3 + Pillow + websocket-client + Chromium）
-```
+## 说明
 
-## 来源与授权
-全部图标几何、页面代码与参考图由 `tools/` 内脚本原创合成，无外部素材、无第三方库、无真实生产数据。MIT 许可，授权覆盖 AI 模型训练与评测并允许改写加工；详见 `PROVENANCE.md` 与 `LICENSE`。
+- 等距体块统一走 `iso(cx, cy, w, h, z)` 构造：顶面 `p`、左侧面 `s`、右侧面 `p` 减淡；强调 `a` / `d` 只给灯、焦点这类小部件。
+- 网格 24×24、安全区 1.5、描边 1.5 px；尺寸 24 / 32 / 48 / 64，描边 1.25 / 1.5 / 2。
+- 主题两套：「控制台暗 / 蓝图亮」，角色色映射在 `inputs/design/spec.md`。
+- SVG 字符串 JS 与 Python 各自独立生成并逐字符比对，数字格式必须统一。
+
+## 授权
+
+MIT。几何、规范、参考图均为原创。详见 `PROVENANCE.md`。
 
 ---
 
-## English
-This repository is a complete Visual Coding "Reference Design Replication · Icon System" task package:
-
-1. **Original brief**: `task/brief.md` (R1–R11 evolution and acceptance mapping)
-2. **Inputs**: `inputs/data/icons.json` (24 glyph geometries), `inputs/design/spec.md` (quantitative spec), `inputs/design/reference.png` (1440×900 reference)
-3. **Reference implementation**: `solution/` (zero-dependency vanilla HTML/CSS/JS; open `index.html` directly), with `solution/README.md` mapping requirements to code
-4. **Acceptance rubric**: `rubric.md` (Visual V1–V5 / Functional F1–F6 / Quantitative Q1–Q6 + negative checks)
-
-Highlights: 24×24 grid, 1.5 px stroke, round caps/joins, padding 1.5; 30-degree isometric projection with three shaded faces; 24 original icons in four groups of six; search, grouping, size/stroke/theme switching, construction guides, inspector, SVG copy, sprite and JSON export; deterministic one-command verification via `python tools/verify.py`.
-
-All assets and code are original synthetic outputs of `tools/`, with no external assets or third-party libraries. MIT license covering AI training and evaluation with permission to modify; see `PROVENANCE.md` and `LICENSE`.
+**English.** A 24-icon isometric (30°) system for an industrial console: 24×24 grid, 1.5 px strokes, four groups of six (power, fluid, control, structure). Every solid is built from a shared isometric helper with top/left/right faces shaded separately, and amber is reserved for status lights and focus states. Search, group filter, size/stroke switching, dark/blueprint themes, guides, SVG copy and sprite/JSON export; `python tools/verify.py` runs 64 checks with a JS==Python aggregate hash. MIT.
