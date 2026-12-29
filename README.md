@@ -22,7 +22,7 @@
 
 | 项 | 结果 |
 |---|---|
-| `python tools/verify.py` | 69/69 |
+| `python tools/verify.py` | 72/72 |
 | 参考截图相似度 | 1.0000 |
 | 确定性截图 SHA-256 | `597d1755…`（两次独立加载相同） |
 | 聚合哈希（JS vs Python） | `be473e15`，一致 |
@@ -47,4 +47,4 @@ MIT。几何、规范、参考图均为原创。详见 `PROVENANCE.md`。
 
 ---
 
-**English.** A 24-icon isometric (30°) system for an industrial console: 24×24 grid, 1.5 px strokes, four groups of six (power, fluid, control, structure). Every solid is built from a shared isometric helper with top/left/right faces shaded separately, and amber is reserved for status lights and focus states. Search, group filter, size/stroke switching, dark/blueprint themes, guides, SVG copy and sprite/JSON export; `python tools/verify.py` runs 69 checks with a JS==Python aggregate hash. MIT.
+**English.** A 24-icon isometric (30°) system for an industrial console: 24×24 grid, 1.5 px strokes, four groups of six (power, fluid, control, structure). Every solid is built from a shared isometric helper with top/left/right faces shaded separately, and amber is reserved for status lights and focus states. Search, group filter, size/stroke switching, dark/blueprint themes, guides, SVG copy and sprite/JSON export; `python tools/verify.py` runs 72 checks with a JS==Python aggregate hash. MIT.
