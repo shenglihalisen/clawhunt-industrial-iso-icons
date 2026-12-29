@@ -1,0 +1,328 @@
+{
+  "summary": "ALL CHECKS PASSED (64/64)",
+  "checks": [
+    {
+      "name": "file README.md",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "file LICENSE",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "file PROVENANCE.md",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "file rubric.md",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "file verification-evidence.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "file task/brief.md",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "file inputs/data/icons.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "file inputs/design/spec.md",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "file inputs/design/reference.png",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "file solution/README.md",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "file solution/index.html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "file solution/styles.css",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "file solution/data.js",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "file solution/app.js",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "file tools/gen_icons.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "file tools/build_data_js.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "file tools/capture_reference.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "file tools/verify.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "file evidence/shot_390.png",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "file evidence/shot_768.png",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "file evidence/shot_1440.png",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "spec grid == 24",
+      "ok": true,
+      "detail": "24"
+    },
+    {
+      "name": "spec stroke == 1.5",
+      "ok": true,
+      "detail": "1.5"
+    },
+    {
+      "name": "spec linecap/linejoin == round",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "spec padding == 1.5",
+      "ok": true,
+      "detail": "1.5"
+    },
+    {
+      "name": "spec groups == 4",
+      "ok": true,
+      "detail": "['动力', '流体', '控制', '结构']"
+    },
+    {
+      "name": "icon count == 24",
+      "ok": true,
+      "detail": "24"
+    },
+    {
+      "name": "icon ids unique",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "icon names unique",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "group 动力 has 6 icons",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "group 流体 has 6 icons",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "group 控制 has 6 icons",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "group 结构 has 6 icons",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "all primitive roles valid",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "all primitive types valid",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "all path commands valid",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "all 776 numeric coordinates inside 0..24 grid",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "every icon has 3..6 primitives",
+      "ok": true,
+      "detail": "{'gearbox': 5, 'motor': 5, 'pump': 5, 'cylinder': 5, 'turbine': 4, 'crankshaft': 5, 'valve': 5, 'elbow': 5, 'tank': 5, 'flowmeter': 5, 'nozzle': 5, 'cooling': 5, 'gauge': 5, 'breaker': 5, 'sensor': 5, 'relay': 5, 'switch': 5, 'beacon': 5, 'bracket': 4, 'bolt': 5, 'beam': 4, 'conveyor': 5, 'arm': 5, 'plinth': 4}"
+    },
+    {
+      "name": "solution/data.js parses",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "data.js == icons.json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no external http(s) URLs except SVG xmlns",
+      "ok": true,
+      "detail": "['http://www.w3.org/2000/svg', 'http://www.w3.org/2000/svg', 'http://www.w3.org/2000/svg']"
+    },
+    {
+      "name": "browser: 24 cards rendered",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "browser: initial state",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "browser: aggHash matches Python",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "reference.png similarity >= 0.985",
+      "ok": true,
+      "detail": "1.0000 mismatch_pixels=0/1296000"
+    },
+    {
+      "name": "search '阀门' -> 1 card (valve)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "group '动力' -> 6 cards",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "size 64 -> svg width 64",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "stroke 2 -> stroke-width 2",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "theme light -> body attr + primary color",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "guides -> construction overlay",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "click card -> inspector name",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "inspector code == Python svg_of(valve)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "copy SVG == Python svg_of(valve)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "keyboard Enter selects gauge",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "sprite export == Python recomputation",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "sprite has 24 symbols",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "JSON export has 24 icons",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "determinism: identical SHA-256 after reload",
+      "ok": true,
+      "detail": "69df3306e7b25959"
+    },
+    {
+      "name": "viewport 390 no horizontal overflow",
+      "ok": true,
+      "detail": "{'sw': 390, 'iw': 390}"
+    },
+    {
+      "name": "viewport 768 no horizontal overflow",
+      "ok": true,
+      "detail": "{'sw': 768, 'iw': 768}"
+    },
+    {
+      "name": "viewport 1440 no horizontal overflow",
+      "ok": true,
+      "detail": "{'sw': 1440, 'iw': 1440}"
+    },
+    {
+      "name": "console error count == 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "all loaded resources local (no external hosts)",
+      "ok": true,
+      "detail": "['http://127.0.0.1:8167/styles.css', 'http://127.0.0.1:8167/data.js', 'http://127.0.0.1:8167/app.js']"
+    }
+  ],
+  "reference_similarity": 1.0,
+  "determinism_sha256": "69df3306e7b259597a581e519773a8153f8d96ec0dc643d7fbd326f46a9fcffc",
+  "agg_hash": "be473e15"
+}
